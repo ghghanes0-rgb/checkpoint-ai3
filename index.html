@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pricing Cards</title>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Container pour toutes les cartes */
+.cards-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+/* Style de chaque carte */
+.card {
+    background-color: #fff;
+    width: 300px;
+    padding: 20px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    border-radius: 10px;
+    text-align: left;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* Titres et prix */
+.card .title {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.card .price {
+    font-size: 20px;
+    color: green;
+    margin-bottom: 15px;
+}
+
+/* Liste des fonctionnalités */
+.card .features {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 15px 0;
+}
+
+.card .features li {
+    padding: 8px 0;
+    border-bottom: 1px solid #eee;
+}
+
+/* Bouton */
+.card .btn {
+    display: inline-block;
+    background-color: #007BFF;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    text-align: center;
+    transition: background-color 0.3s;
+}
+
+.card .btn:hover {
+    background-color: #0056b3;
+}
+
+/* Responsive */
+@media (max-width: 1000px) {
+    .cards-container {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 650px) {
+    .card {
+        width: 90%;
+    }
+}
+</style>
+</head>
+<body>
+
+<div class="cards-container">
+    <div class="card">
+        <h2 class="title">Basic Plan</h2>
+        <p class="price">$9.99 /month</p>
+        <ul class="features">
+            <li>1 GB Storage</li>
+            <li>Basic Support</li>
+            <li>All Core Features</li>
+        </ul>
+        <button class="btn">Start Trial</button>
+    </div>
+
+    <div class="card">
+        <h2 class="title">Pro Plan</h2>
+        <p class="price">$19.99 /month</p>
+        <ul class="features">
+            <li>10 GB Storage</li>
+            <li>Priority Support</li>
+            <li>All Pro Features</li>
+        </ul>
+        <button class="btn">Start Trial</button>
+    </div>
+
+    <div class="card">
+        <h2 class="title">Enterprise Plan</h2>
+        <p class="price">$49.99 /month</p>
+        <ul class="features">
+            <li>100 GB Storage</li>
+            <li>24/7 Support</li>
+            <li>All Enterprise Features</li>
+        </ul>
+        <button class="btn">Start Trial</button>
+    </div>
+</div>
+
+</body>
+</html>
